@@ -1,0 +1,52 @@
+<div class="container">
+  <h2>Symptom Checker</h2>
+  
+  <div class="input-section">
+    <mat-form-field appearance="fill" class="full-width">
+      <!-- <mat-label class="">Enter symptoms (comma separated)</mat-label> -->
+
+      <input type="text" matInput [(ngModel)]="age" placeholder="enter age"/>
+    </mat-form-field>
+
+     <mat-form-field appearance="fill" class="full-width">
+      <!-- <mat-label class="">Enter symptoms (comma separated)</mat-label> -->
+
+       <input type="text" matInput [(ngModel)]="gender" placeholder="enter gender"/>
+    </mat-form-field>
+     <mat-form-field appearance="fill" class="full-width">
+      <!-- <mat-label class="">Enter symptoms (comma separated)</mat-label> -->
+
+       <input type="text" matInput [(ngModel)]="body_temp" placeholder="enter body_temp"/>
+    </mat-form-field>
+     <mat-form-field appearance="fill" class="full-width">
+      <!-- <mat-label class="">Enter symptoms (comma separated)</mat-label> -->
+
+      <input type="text" matInput [(ngModel)]="blood_pressure" placeholder="bp"/>
+    </mat-form-field>
+     <mat-form-field appearance="fill" class="full-width">
+      <!-- <mat-label class="">Enter symptoms (comma separated)</mat-label> -->
+
+      <textarea matInput [(ngModel)]="symptoms" placeholder=" Enter symptoms (comma separated, e.g., fever, headache, rash)"></textarea>
+    </mat-form-field>
+    
+    <button mat-raised-button color="primary" (click)="predict()" [disabled]="isLoading">
+      {{ isLoading ? 'Predicting...' : 'Predict Diagnosis' }}
+    </button>
+  </div>
+
+  <div *ngIf="error" class="error">
+    {{ error }}
+  </div>
+
+  <div *ngIf="predictions" class="results">
+    <h3>Possible Diagnoses:</h3>
+    <mat-card class="diagnosis-card">
+      <mat-card-header>
+        <mat-card-title>{{ predictions?.diagnosis }}</mat-card-title>
+        <mat-card-subtitle>{{ predictions?.diagnosis_confidence }}% confidence</mat-card-subtitle>
+         <mat-card-title>{{ predictions?.recommendation }}</mat-card-title>
+        <mat-card-subtitle>{{ predictions?.recommendation_confidence }}% confidence</mat-card-subtitle>
+      </mat-card-header>
+    </mat-card>
+  </div>
+</div>

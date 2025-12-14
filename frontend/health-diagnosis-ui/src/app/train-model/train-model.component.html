@@ -1,0 +1,20 @@
+<div class="container">
+  <h2>Train Diagnosis Model</h2>
+  
+  <div class="file-upload">
+    <input type="file" (change)="onFileSelected($event)" accept=".csv">
+    <button mat-raised-button color="primary" (click)="trainModel()" [disabled]="!selectedFile">
+      Train Model
+    </button>
+  </div>
+
+  <div *ngIf="trainingStatus" class="status">
+    <p>{{ trainingStatus }}</p>
+    <div *ngIf="diagnoses.length > 0">
+      <h4>Available Diagnoses:</h4>
+      <ul>
+        <li *ngFor="let diagnosis of diagnoses">{{ diagnosis }}</li>
+      </ul>
+    </div>
+  </div>
+</div>

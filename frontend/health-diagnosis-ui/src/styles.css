@@ -1,0 +1,49 @@
+/* You can add global styles to this file, and also import other style files */
+/* Global Styles */
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  padding: 20px;
+  background-color: #f5f5f5;
+}
+
+.container {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+.full-width {
+  width: 100%;
+}
+
+button {
+  margin-top: 10px;
+}
+
+.error {
+  color: #f44336;
+  margin-top: 10px;
+}
+
+.diagnosis-card {
+  margin-bottom: 10px;
+}
+
+.status {
+  margin-top: 20px;
+}
+
+.component-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+@media (max-width: 768px) {
+  .component-container {
+    grid-template-columns: 1fr;
+  }
+}

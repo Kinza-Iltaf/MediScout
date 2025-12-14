@@ -1,0 +1,101 @@
+ID,Age,Gender,Symptoms,Temperature_C,Diagnosis
+1,43,Female,"rash, headache, fever, vomiting",38.6,Dengue
+2,20,Female,"body pain, rash, joint pain",39.4,Dengue
+3,39,Female,"joint pain, headache, bleeding",40,Dengue
+4,32,Male,"fever, joint pain, rash, vomiting",39.7,Dengue
+5,12,Female,"rash, fever, bleeding, vomiting, body pain",40.5,Dengue
+6,25,Female,"rash, body pain, fever",39.2,Dengue
+7,35,Female,"vomiting, rash, joint pain, fever, body pain",39.7,Dengue
+8,10,Female,"joint pain, headache, body pain, rash, vomiting",39.9,Dengue
+9,15,Female,"body pain, joint pain, bleeding",38.7,Dengue
+10,18,Male,"body pain, joint pain, vomiting, headache",40.5,Dengue
+11,18,Male,"fever, bleeding, headache",40.1,Dengue
+12,26,Female,"fever, bleeding, joint pain",40.3,Dengue
+13,23,Female,"vomiting, fever, body pain",40.4,Dengue
+14,14,Female,"vomiting, rash, joint pain",39.6,Dengue
+15,24,Female,"bleeding, headache, joint pain, vomiting, body pain",39.4,Dengue
+16,34,Female,"vomiting, headache, rash, body pain, fever",39.7,Dengue
+17,15,Male,"joint pain, fever, headache, bleeding, rash",39.2,Dengue
+18,14,Female,"vomiting, rash, headache, body pain, joint pain",38.8,Dengue
+19,15,Male,"body pain, vomiting, rash",40.5,Dengue
+20,17,Female,"headache, joint pain, vomiting, bleeding",40.5,Dengue
+21,1,Male,"diarrhea, dehydration, vomiting, abdominal pain",37.7,Diarrhea
+22,6,Female,"weakness, diarrhea, dehydration, abdominal pain",38.2,Diarrhea
+23,9,Female,"dehydration, nausea, vomiting, abdominal pain",38.3,Diarrhea
+24,3,Male,"dehydration, vomiting, diarrhea",37.8,Diarrhea
+25,8,Male,"vomiting, diarrhea, weakness, nausea, abdominal pain",38.1,Diarrhea
+26,2,Male,"vomiting, abdominal pain, diarrhea, dehydration, nausea",37.5,Diarrhea
+27,2,Female,"abdominal pain, diarrhea, nausea, dehydration, weakness",38.5,Diarrhea
+28,4,Male,"dehydration, nausea, abdominal pain",37.1,Diarrhea
+29,1,Female,"nausea, dehydration, weakness, vomiting",37.4,Diarrhea
+30,6,Female,"nausea, weakness, dehydration, vomiting, diarrhea",38.4,Diarrhea
+31,6,Male,"nausea, weakness, dehydration, diarrhea, vomiting",37.5,Diarrhea
+32,9,Male,"nausea, abdominal pain, vomiting, dehydration, weakness",37.4,Diarrhea
+33,5,Male,"weakness, vomiting, nausea, abdominal pain",38,Diarrhea
+34,7,Male,"vomiting, diarrhea, weakness, dehydration, nausea",37.7,Diarrhea
+35,8,Male,"weakness, nausea, diarrhea, vomiting, abdominal pain",37.1,Diarrhea
+36,10,Male,"abdominal pain, weakness, vomiting, dehydration",37.6,Diarrhea
+37,3,Female,"vomiting, diarrhea, dehydration, weakness",37.1,Diarrhea
+38,2,Male,"weakness, dehydration, diarrhea, abdominal pain, nausea",37.7,Diarrhea
+39,4,Male,"abdominal pain, weakness, nausea, dehydration",37.7,Diarrhea
+40,4,Female,"dehydration, nausea, weakness, diarrhea",38.3,Diarrhea
+41,25,Female,"chest pain, weight loss, cough, night sweats, fever",38.2,Tuberculosis
+42,37,Male,"cough, chest pain, fatigue, fever, weight loss",39.4,Tuberculosis
+43,56,Male,"cough, fever, fatigue",39.5,Tuberculosis
+44,51,Female,"fatigue, cough, fever, chest pain",39.3,Tuberculosis
+45,22,Female,"chest pain, night sweats, cough, fatigue, fever",39.2,Tuberculosis
+46,52,Male,"weight loss, night sweats, cough, fever, fatigue",38.7,Tuberculosis
+47,48,Male,"night sweats, fever, fatigue, weight loss",38.1,Tuberculosis
+48,43,Male,"fatigue, fever, chest pain",38.6,Tuberculosis
+49,26,Male,"fatigue, cough, fever, chest pain, night sweats",38.3,Tuberculosis
+50,45,Male,"cough, fever, chest pain, fatigue, weight loss",37.6,Tuberculosis
+51,44,Male,"cough, chest pain, night sweats",39.1,Tuberculosis
+52,53,Female,"fever, weight loss, fatigue, night sweats, chest pain",38.4,Tuberculosis
+53,48,Male,"night sweats, fatigue, fever",37.6,Tuberculosis
+54,53,Male,"night sweats, weight loss, chest pain, cough, fatigue",38.8,Tuberculosis
+55,36,Male,"weight loss, cough, fever",39.2,Tuberculosis
+56,57,Male,"night sweats, fever, cough",37.6,Tuberculosis
+57,44,Male,"fever, weight loss, night sweats, fatigue, chest pain",38.2,Tuberculosis
+58,41,Male,"fatigue, night sweats, cough",39.2,Tuberculosis
+59,57,Male,"fatigue, chest pain, weight loss, night sweats",38.8,Tuberculosis
+60,53,Female,"night sweats, weight loss, fatigue, fever",38,Tuberculosis
+61,37,Male,"nosebleed, dizziness, headache",36.8,Hypertension
+62,65,Female,"nosebleed, dizziness, shortness of breath",37,Hypertension
+63,68,Male,"dizziness, chest pain, nosebleed, blurred vision, shortness of breath",37.2,Hypertension
+64,49,Female,"nosebleed, headache, blurred vision",36.9,Hypertension
+65,41,Male,"chest pain, dizziness, blurred vision, nosebleed",37.4,Hypertension
+66,64,Male,"shortness of breath, headache, nosebleed, chest pain, dizziness",37.1,Hypertension
+67,65,Male,"chest pain, headache, blurred vision, dizziness, shortness of breath",37.1,Hypertension
+68,51,Male,"headache, blurred vision, nosebleed",37.3,Hypertension
+69,38,Female,"shortness of breath, dizziness, chest pain",37.3,Hypertension
+70,61,Female,"headache, dizziness, nosebleed",36.8,Hypertension
+71,66,Female,"shortness of breath, chest pain, dizziness",37.4,Hypertension
+72,59,Male,"headache, shortness of breath, chest pain, dizziness, nosebleed",37.2,Hypertension
+73,51,Female,"headache, chest pain, shortness of breath, blurred vision, nosebleed",37.2,Hypertension
+74,70,Female,"shortness of breath, chest pain, headache",37.4,Hypertension
+75,35,Female,"blurred vision, headache, chest pain",37.4,Hypertension
+76,57,Male,"nosebleed, chest pain, headache, shortness of breath, blurred vision",37.4,Hypertension
+77,70,Male,"nosebleed, blurred vision, shortness of breath, headache",37.5,Hypertension
+78,55,Male,"headache, blurred vision, nosebleed, dizziness",37.5,Hypertension
+79,42,Male,"blurred vision, nosebleed, shortness of breath, headache, chest pain",37.2,Hypertension
+80,62,Male,"dizziness, shortness of breath, blurred vision",37.3,Hypertension
+81,57,Female,"blurred vision, frequent urination, fatigue",36.8,Diabetes
+82,52,Male,"increased thirst, hunger, frequent urination, fatigue, weight loss",37.4,Diabetes
+83,46,Female,"fatigue, weight loss, frequent urination",37,Diabetes
+84,46,Male,"blurred vision, weight loss, hunger, increased thirst, fatigue",37,Diabetes
+85,44,Female,"increased thirst, weight loss, blurred vision, fatigue",36.7,Diabetes
+86,49,Female,"hunger, weight loss, fatigue, blurred vision",37.4,Diabetes
+87,45,Male,"weight loss, frequent urination, hunger",37,Diabetes
+88,47,Male,"increased thirst, weight loss, blurred vision",37.4,Diabetes
+89,63,Male,"hunger, blurred vision, frequent urination",37.2,Diabetes
+90,38,Male,"blurred vision, hunger, increased thirst, weight loss, frequent urination",37.5,Diabetes
+91,36,Male,"blurred vision, fatigue, increased thirst",37,Diabetes
+92,56,Male,"weight loss, hunger, blurred vision, increased thirst",37.2,Diabetes
+93,46,Female,"frequent urination, increased thirst, fatigue",37.2,Diabetes
+94,57,Male,"frequent urination, hunger, weight loss, blurred vision",36.6,Diabetes
+95,52,Male,"fatigue, weight loss, blurred vision",37.4,Diabetes
+96,34,Male,"hunger, frequent urination, increased thirst, blurred vision",36.9,Diabetes
+97,30,Female,"fatigue, frequent urination, blurred vision",37,Diabetes
+98,59,Female,"hunger, fatigue, frequent urination, blurred vision",37,Diabetes
+99,30,Male,"blurred vision, fatigue, weight loss, hunger, increased thirst",37,Diabetes
+100,55,Male,"hunger, frequent urination, weight loss, blurred vision",36.8,Diabetes
